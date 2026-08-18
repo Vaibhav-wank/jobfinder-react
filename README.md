@@ -1,16 +1,83 @@
-# React + Vite
+# JobFinder - Job Portal Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+JobFinder is a modern job portal web application developed using React.js.
 
-Currently, two official plugins are available:
+The platform allows job seekers to search and apply for jobs, while employers can post and manage job opportunities.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+### 👨‍💼 For Job Seekers
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- User registration and login
+- Search jobs by title, company, or keyword
+- Search jobs by location
+- Filter jobs by job type
+- View complete job details
+- Apply for jobs
+- View submitted applications
+- User profile
+- Save jobs
 
-## Expanding the ESLint configuration
+### 🏢 For Employers
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Employer registration
+- Employer login
+- Employer dashboard
+- Post new job opportunities
+- View posted jobs
+- Manage job listings
+
+### 🌐 General Features
+
+- Responsive user interface
+- React Router navigation
+- Dynamic job details
+- Application tracking
+- LocalStorage-based data persistence
+- Custom 404 page
+- Mobile navigation menu
+- Modern black and royal blue UI
+
+## 🛠️ Technologies Used
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- React Router DOM
+- React Icons
+- Vite
+- Browser LocalStorage
+
+## 📂 Project Structure
+
+```text
+JobFinder/
+│
+├── public/
+│
+├── src/
+│   ├── components/
+│   │   └── Navbar.jsx
+│   │
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── Jobs.jsx
+│   │   ├── JobDetails.jsx
+│   │   ├── Applications.jsx
+│   │   ├── Employer.jsx
+│   │   ├── PostJob.jsx
+│   │   ├── Profile.jsx
+│   │   ├── SavedJobs.jsx
+│   │   ├── Login.jsx
+│   │   ├── Register.jsx
+│   │   └── NotFound.jsx
+│   │
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── .gitignore
+├── package.json
+├── vite.config.js
+└── README.md
